@@ -1,7 +1,9 @@
 The compatibility of ooc projects is as follow:
 
-===================================================  ==========
-project                                              rock 0.9.2
----------------------------------------------------  ----------
-`ooczmq <https://github.com/nddrylliog/oczmq>`_      Yes
-===================================================  ==========
+============================================================  ==========
+project                                                       rock 0.9.2
+---------------------------------------------------           ----------
+`ooczmq <https://github.com/nddrylliog/ooczmq>`_              Yes
+`oc <https://github.com/nddrylliog/oc>`_                      Yes
+`nagaqueen <https://github.com/nddrylliog/nagaqueen>`_        Yes
+============================================================  ==========
